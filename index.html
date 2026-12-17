@@ -11,10 +11,10 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://haarismarkets.pages.dev/">
   <meta property="og:title" content="Haaris Markets | Newsletters for Science-Based Fitness Creators">
+  
   <meta property="og:description" content="Weekly newsletters written in your voice that turn your Instagram audience into subscribers, and your subscribers into clients.">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23a62c37'/><path fill='%23ffffff' d='M18 15h8v13h12V15h8v34h-8V35H26v14h-8z'/></svg>">
-
   <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAABmJLR0QA/wD/AP+gvaeTAAACk0lEQVR4nO3cMWpUYRSAUROiIQRGwUGIqcVm0DIgCLoVCwWtXIOdjZWCFpYpbVyAgjsQGxHsVBALHRCJiriB+VI4b5hxOGcB997ig795vI3DycEJmGVz2QewusRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkLaWfcBs+9evXrpzc84hL2/f/fH5y0AXzbZzbnzt0YM5h7x++OTDi1cDXTSkFY1jezQ6c/HCnEM2t04OdM5xK+a/c3s0GuicgXlWSOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgrehvnwYxvjzZ3d9b6Iqd8dmFzl+udY7jyv17yz7h/+ZZIYmDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDtM6fCb55/PTnt+lCV5w6PZrcurHQFUu0znG8f/b8+8dPC12xe35vjePwrJDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZBW9G+CR9Pp17fv5hzy5/evgc45bsX8dx5NF/s/zH+2cTg5WPYNrCjPCkkcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB+kv0T8v4AjFw7gAAAAASUVORK5CYII=">
 
   <style>
@@ -511,7 +511,7 @@ ol {
   align-items: center;
 }
 
-/* Let grid columns shrink below their content's width (the captcha is fixed-width) */
+/* Let grid columns shrink below their content's width */
 .course > * {
   min-width: 0;
 }
@@ -606,12 +606,6 @@ ol {
   border-color: var(--red-text) !important;
 }
 
-#course #course-signup .ml-form-recaptcha {
-  float: none !important;
-  margin: 0 0 16px !important;
-  padding: 0 !important;
-}
-
 #course #course-signup .ml-form-embedSubmit {
   float: none !important;
   width: 100% !important;
@@ -660,16 +654,9 @@ ol {
   font-size: 1rem !important;
 }
 
-/* Google's "I'm not a robot" box is a fixed 304px wide; shrink it on narrow phones */
 @media (max-width: 400px) {
   #course #course-signup {
     padding: 20px;
-  }
-
-  #course #course-signup .g-recaptcha {
-    transform: scale(0.82);
-    transform-origin: left top;
-    height: 64px;
   }
 }
 
@@ -1278,14 +1265,13 @@ ol {
     <p>This site uses the following third-party services. Each handles your data under its own privacy policy.</p>
     <ul>
     <li><strong>MailerLite</strong> stores signup email addresses and sends the emails. <a href="https://www.mailerlite.com/legal/privacy-policy" target="_blank" rel="noopener">MailerLite privacy policy</a></li>
-    <li><strong>Google reCAPTCHA</strong> is part of the signup form and checks that signups come from real people. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google privacy policy</a></li>
     <li><strong>Cal.com</strong> handles call bookings. Calls take place on Google Meet. <a href="https://cal.com/privacy" target="_blank" rel="noopener">Cal.com privacy policy</a></li>
     <li><strong>Cloudflare</strong> hosts this website. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare privacy policy</a></li>
     </ul>
     <p>These providers may store data outside your country.</p>
 
     <h3>Cookies</h3>
-    <p>This site does not set its own cookies. The signup form (MailerLite and Google reCAPTCHA) and the booking page (Cal.com) may set cookies or similar technologies needed for them to work.</p>
+    <p>This site does not set its own cookies. The signup form (MailerLite) and the booking page (Cal.com) may set cookies or similar technologies needed for them to work.</p>
 
     <h3>How long I keep it</h3>
     <p>Email addresses are kept until you unsubscribe or ask me to delete them. Booking information is kept for as long as it is needed to discuss or provide my services, then deleted on request.</p>
@@ -1355,10 +1341,6 @@ ol {
   if (formCard) {
     if ('MutationObserver' in window) {
       const watcher = new MutationObserver(() => {
-        // Ask Google to draw the robot check in dark mode (ignored if it already rendered)
-        const captcha = formCard.querySelector('.g-recaptcha:not([data-theme])');
-        if (captcha) captcha.setAttribute('data-theme', 'dark');
-
         const success = formCard.querySelector('.ml-form-successBody');
         if (!success || success.offsetParent === null) return; // not shown yet
 
